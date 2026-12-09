@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-09T01:20:15.908Z",
+  "updatedAt": "2026-12-09T01:22:41.735Z",
   "latestDraw": {
-    "issue": "3516327",
-    "abc": "2+0+7",
-    "sum": 9,
+    "issue": "3516328",
+    "abc": "9+1+0",
+    "sum": 10,
     "size": "小",
-    "oe": "单",
-    "combo": "小单",
+    "oe": "双",
+    "combo": "小双",
     "date": "2026-12-09",
-    "time": "09:19:00"
+    "time": "09:22:30"
   },
-  "nextIssue": "3516328",
+  "nextIssue": "3516329",
   "algorithms": {
     "a1": {
       "name": "算法一｜接口+校正",
@@ -370,6 +370,16 @@
     }
   },
   "drawHistory": [
+    {
+      "issue": "3516328",
+      "abc": "9+1+0",
+      "sum": 10,
+      "size": "小",
+      "oe": "双",
+      "combo": "小双",
+      "date": "2026-12-09",
+      "time": "09:22:30"
+    },
     {
       "issue": "3516327",
       "abc": "2+0+7",
@@ -1349,16 +1359,6 @@
       "combo": "小单",
       "date": "2026-12-09",
       "time": "03:39:30"
-    },
-    {
-      "issue": "3516229",
-      "abc": "1+1+5",
-      "sum": 7,
-      "size": "小",
-      "oe": "单",
-      "combo": "小单",
-      "date": "2026-12-09",
-      "time": "03:36:00"
     }
   ],
   "v3": {
@@ -1469,15 +1469,15 @@
   },
   "dataSource": "keno",
   "autoReference": {
-    "issue": "3516328",
+    "issue": "3516329",
     "picks": [
       {
         "name": "小双",
-        "confidence": 62
+        "confidence": 64
       },
       {
         "name": "大双",
-        "confidence": 59
+        "confidence": 60
       }
     ],
     "reason": "近8期回补"
@@ -1550,24 +1550,6 @@
     }
   },
   "comparisons": {
-    "3509783": {
-      "issue": "3509783",
-      "autoPicks": [
-        "大单",
-        "小单"
-      ],
-      "autoConfidence": [
-        61,
-        57
-      ],
-      "status": "已开奖",
-      "createdAt": "2026-11-22T18:43:43.313Z",
-      "actualSum": 9,
-      "actualCombo": "小单",
-      "actualABC": "2+1+6",
-      "autoResult": "对",
-      "settledAt": "2026-11-22T18:47:15.072Z"
-    },
     "3509784": {
       "issue": "3509784",
       "autoPicks": [
@@ -3137,10 +3119,28 @@
         62,
         59
       ],
+      "status": "已开奖",
+      "createdAt": "2026-12-09T01:20:15.907Z",
+      "actualSum": 10,
+      "actualCombo": "小双",
+      "actualABC": "9+1+0",
+      "autoResult": "对",
+      "settledAt": "2026-12-09T01:22:41.734Z"
+    },
+    "3516329": {
+      "issue": "3516329",
+      "autoPicks": [
+        "小双",
+        "大双"
+      ],
+      "autoConfidence": [
+        64,
+        60
+      ],
       "status": "待",
-      "createdAt": "2026-12-09T01:20:15.907Z"
+      "createdAt": "2026-12-09T01:22:41.735Z"
     }
   },
-  "countdown": "02:17",
-  "countdownEndsAt": 1796779352907
+  "countdown": "03:20",
+  "countdownEndsAt": 1796779561734
 }
