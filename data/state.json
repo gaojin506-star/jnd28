@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-19T14:34:22.333Z",
+  "updatedAt": "2026-12-19T14:35:14.701Z",
   "latestDraw": {
-    "issue": "3520564",
-    "abc": "3+8+5",
-    "sum": 16,
-    "size": "大",
-    "oe": "双",
-    "combo": "大双",
+    "issue": "3520565",
+    "abc": "1+8+2",
+    "sum": 11,
+    "size": "小",
+    "oe": "单",
+    "combo": "小单",
     "date": "2026-12-19",
-    "time": "22:31:30"
+    "time": "22:35:00"
   },
-  "nextIssue": "3520565",
+  "nextIssue": "3520566",
   "algorithms": {
     "a1": {
       "name": "算法一｜接口+校正",
@@ -370,6 +370,16 @@
     }
   },
   "drawHistory": [
+    {
+      "issue": "3520565",
+      "abc": "1+8+2",
+      "sum": 11,
+      "size": "小",
+      "oe": "单",
+      "combo": "小单",
+      "date": "2026-12-19",
+      "time": "22:35:00"
+    },
     {
       "issue": "3520564",
       "abc": "3+8+5",
@@ -1349,16 +1359,6 @@
       "combo": "大双",
       "date": "2026-12-19",
       "time": "16:19:00"
-    },
-    {
-      "issue": "3520466",
-      "abc": "8+2+6",
-      "sum": 16,
-      "size": "大",
-      "oe": "双",
-      "combo": "大双",
-      "date": "2026-12-19",
-      "time": "16:15:30"
     }
   ],
   "v3": {
@@ -1469,11 +1469,11 @@
   },
   "dataSource": "keno",
   "autoReference": {
-    "issue": "3520565",
+    "issue": "3520566",
     "picks": [
       {
         "name": "小单",
-        "confidence": 63
+        "confidence": 65
       },
       {
         "name": "大单",
@@ -1550,19 +1550,6 @@
     }
   },
   "comparisons": {
-    "3513764": {
-      "issue": "3513764",
-      "autoPicks": [
-        "小单",
-        "大双"
-      ],
-      "autoConfidence": [
-        64,
-        57
-      ],
-      "status": "待",
-      "createdAt": "2026-12-02T16:27:11.795Z"
-    },
     "3514198": {
       "issue": "3514198",
       "autoPicks": [
@@ -3137,10 +3124,28 @@
         63,
         54
       ],
+      "status": "已开奖",
+      "createdAt": "2026-12-19T14:34:22.333Z",
+      "actualSum": 11,
+      "actualCombo": "小单",
+      "actualABC": "1+8+2",
+      "autoResult": "对",
+      "settledAt": "2026-12-19T14:35:14.701Z"
+    },
+    "3520566": {
+      "issue": "3520566",
+      "autoPicks": [
+        "小单",
+        "大单"
+      ],
+      "autoConfidence": [
+        65,
+        54
+      ],
       "status": "待",
-      "createdAt": "2026-12-19T14:34:22.333Z"
+      "createdAt": "2026-12-19T14:35:14.701Z"
     }
   },
-  "countdown": "00:41",
-  "countdownEndsAt": 1797690903332
+  "countdown": "03:17",
+  "countdownEndsAt": 1797691111700
 }
