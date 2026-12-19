@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-19T21:45:43.778Z",
+  "updatedAt": "2026-12-19T21:49:11.019Z",
   "latestDraw": {
-    "issue": "3520688",
-    "abc": "3+3+7",
-    "sum": 13,
-    "size": "小",
-    "oe": "单",
-    "combo": "小单",
+    "issue": "3520689",
+    "abc": "9+0+9",
+    "sum": 18,
+    "size": "大",
+    "oe": "双",
+    "combo": "大双",
     "date": "2026-12-20",
-    "time": "05:45:30"
+    "time": "05:49:00"
   },
-  "nextIssue": "3520689",
+  "nextIssue": "3520690",
   "algorithms": {
     "a1": {
       "name": "算法一｜接口+校正",
@@ -370,6 +370,16 @@
     }
   },
   "drawHistory": [
+    {
+      "issue": "3520689",
+      "abc": "9+0+9",
+      "sum": 18,
+      "size": "大",
+      "oe": "双",
+      "combo": "大双",
+      "date": "2026-12-20",
+      "time": "05:49:00"
+    },
     {
       "issue": "3520688",
       "abc": "3+3+7",
@@ -1349,16 +1359,6 @@
       "combo": "小双",
       "date": "2026-12-20",
       "time": "00:06:00"
-    },
-    {
-      "issue": "3520590",
-      "abc": "9+3+7",
-      "sum": 19,
-      "size": "大",
-      "oe": "单",
-      "combo": "大单",
-      "date": "2026-12-20",
-      "time": "00:02:30"
     }
   ],
   "v3": {
@@ -1469,7 +1469,7 @@
   },
   "dataSource": "keno",
   "autoReference": {
-    "issue": "3520689",
+    "issue": "3520690",
     "picks": [
       {
         "name": "大单",
@@ -1550,19 +1550,6 @@
     }
   },
   "comparisons": {
-    "3514603": {
-      "issue": "3514603",
-      "autoPicks": [
-        "小双",
-        "大单"
-      ],
-      "autoConfidence": [
-        64,
-        58
-      ],
-      "status": "待",
-      "createdAt": "2026-12-04T18:29:47.623Z"
-    },
     "3514718": {
       "issue": "3514718",
       "autoPicks": [
@@ -3142,10 +3129,28 @@
         62,
         54
       ],
+      "status": "已开奖",
+      "createdAt": "2026-12-19T21:45:43.777Z",
+      "actualSum": 18,
+      "actualCombo": "大双",
+      "actualABC": "9+0+9",
+      "autoResult": "错",
+      "settledAt": "2026-12-19T21:49:11.018Z"
+    },
+    "3520690": {
+      "issue": "3520690",
+      "autoPicks": [
+        "大单",
+        "小双"
+      ],
+      "autoConfidence": [
+        62,
+        54
+      ],
       "status": "待",
-      "createdAt": "2026-12-19T21:45:43.777Z"
+      "createdAt": "2026-12-19T21:49:11.018Z"
     }
   },
-  "countdown": "03:20",
-  "countdownEndsAt": 1797716943777
+  "countdown": "03:22",
+  "countdownEndsAt": 1797717153018
 }
